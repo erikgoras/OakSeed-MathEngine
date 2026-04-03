@@ -1,0 +1,22 @@
+Copyright (c) 2026 Erik Göras, OakSeed.ai. All rights reserved.
+
+The OakSeed MathEngine (including Header files and Compiled Binary) is 
+provided for educational and personal non-commercial use only. 
+
+TERMS AND CONDITIONS:
+
+1. PERMISSION: You may use the Header files (.h) to interface with the 
+   provided Binary Library (.so) for learning and testing purposes.
+   
+2. RESTRICTIONS: Redistribution of the compiled binary is permitted 
+   only in its original, unaltered form. You may NOT reverse engineer, 
+   decompile, or disassemble the binary library.
+
+3. PROPRIETARY LOGIC: The implementation logic contained within the 
+   binary is the intellectual property of Erik Göras.
+
+4. COMMERCIAL USE: Any commercial use, integration into paid products, 
+   or access to the full C++ source code requires a separate commercial 
+   license from OakSeed.ai.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
